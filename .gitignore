@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+.ipynb_checkpoints/
+.codex-test-artifacts/
+.env
+.env.*
+!.env.example
+!.env.sample
+*.log
+.vscode/
+__pycache__/
+.venv/
+venv/
